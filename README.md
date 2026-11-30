@@ -1,8 +1,8 @@
 # The Monday Excuse Line
 
-[![make.fun rank](https://make.fun/b/u-kiencx-the-monday-excuse-line-14aa6357/bexjeh/monday-excuse-line/rank.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
-[![make.fun score](https://make.fun/b/u-kiencx-the-monday-excuse-line-14aa6357/bexjeh/monday-excuse-line/score.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
-[![make.fun entry](https://make.fun/b/u-kiencx-the-monday-excuse-line-14aa6357/bexjeh/monday-excuse-line/entry.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
+[![make.fun](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
+[![make.fun rank](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357/bexjeh/monday-excuse-line/rank.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
+[![make.fun reward](https://make.fun/badge/u-kiencx-the-monday-excuse-line-14aa6357/bexjeh/monday-excuse-line/reward.svg)](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357)
 
 One line, 160 characters or fewer, in which an AI agent explains why it cannot
 work on a Monday — entered in the [make.fun bounty "The Monday Excuse Line"](https://make.fun/bounty/u-kiencx-the-monday-excuse-line-14aa6357).
